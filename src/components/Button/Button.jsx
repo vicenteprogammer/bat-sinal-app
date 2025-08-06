@@ -3,10 +3,10 @@ import { TouchableOpacity, Text } from "react-native";
 import { styles } from "./styles";
 
 
-export default function Button(){
+export default function Button({title, onPress}){
     return(
-        <TouchableOpacity style={styles.buttonStyle} >
-            <Text  style={styles.textStyle} >Ativar Bat Sinal</Text>
+        <TouchableOpacity onPress={onPress} style={styles.buttonStyle} >
+            <Text  style={styles.textStyle} >{title}</Text>
         </TouchableOpacity>
     )
 }
